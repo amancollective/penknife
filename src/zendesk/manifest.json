@@ -2,6 +2,7 @@
   "name": "Penknife",
   "author": {
     "name": "Penknife (open source)",
+    "email": "hello@amandudeja.com",
     "url": "https://github.com/amancollective/penknife"
   },
   "defaultLocale": "en",
