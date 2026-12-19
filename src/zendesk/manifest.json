@@ -1,0 +1,33 @@
+{
+  "name": "Penknife",
+  "author": {
+    "name": "Penknife (open source)",
+    "url": "https://github.com/amancollective/penknife"
+  },
+  "defaultLocale": "en",
+  "private": true,
+  "location": {
+    "support": {
+      "ticket_sidebar": {
+        "url": "assets/iframe.html",
+        "flexible": true
+      }
+    }
+  },
+  "version": "1.0.0",
+  "frameworkVersion": "2.0",
+  "parameters": [
+    {
+      "name": "lookback_days",
+      "type": "text",
+      "required": false,
+      "default": "14"
+    },
+    {
+      "name": "only_likely",
+      "type": "checkbox",
+      "required": false,
+      "default": false
+    }
+  ]
+}

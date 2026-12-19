@@ -1,0 +1,18 @@
+{
+  "app": {
+    "name": "Penknife",
+    "short_description": "Find and merge duplicate tickets without leaving the ticket.",
+    "long_description": "Penknife sits in the ticket sidebar and looks for other tickets about the same problem: from the same customer, or with the same words in the subject, from the last two weeks. It shows why each one matched. Press Review merge to see exactly what will happen, then Merge. Nothing is merged until you press Merge. Penknife is free and open source, and it talks only to your own Zendesk, with your own permissions.",
+    "installation_instructions": "Install Penknife, then open any ticket. The Penknife panel appears in the apps sidebar on the right. You can change how far back it looks in the settings below.",
+    "parameters": {
+      "lookback_days": {
+        "label": "How many days back to look",
+        "helpText": "Penknife checks tickets created in this many days before today. Between 1 and 90. Leave empty for 14."
+      },
+      "only_likely": {
+        "label": "Only show likely duplicates",
+        "helpText": "Leave this off to also see tickets that are only possibly the same problem."
+      }
+    }
+  }
+}

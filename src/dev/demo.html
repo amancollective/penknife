@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Penknife demo, with pretend tickets</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="app.css">
+  <style>
+    body { background: var(--mist); min-height: 100vh; }
+    .bar { display: flex; align-items: center; gap: 12px; padding: 12px 20px; border-bottom: 1px solid var(--line); background: var(--paper); flex-wrap: wrap; }
+    .bar a { color: var(--violet-dark); font-weight: 700; }
+    .bar p { margin: 0; color: var(--body); }
+    .bar .btn { margin-left: auto; }
+    .desk { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 20px; padding: 20px; max-width: 1040px; margin: 0 auto; }
+    .ticket, .side { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
+    .ticket h1 { font-size: 20px; margin: 0 0 4px; }
+    .meta { color: var(--body); font-size: 12px; margin-bottom: 16px; }
+    .msg { border-left: 3px solid var(--lilac); padding: 4px 12px; color: var(--ink); }
+    #say { min-height: 1.4em; color: var(--violet-dark); font-weight: 600; margin-top: 16px; }
+    @media (max-width: 760px) { .desk { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="bar">
+    <a href="../">Penknife</a>
+    <p>A demo with made-up tickets. It runs the real sidebar code against a pretend Zendesk in your browser.</p>
+    <button class="btn ghost" id="reset" type="button">Start again</button>
+  </div>
+  <div class="desk">
+    <section class="ticket" aria-label="The open ticket">
+      <h1 id="ticket-subject"></h1>
+      <div class="meta" id="ticket-meta"></div>
+      <p class="msg" id="ticket-body"></p>
+      <p id="say" role="status"></p>
+    </section>
+    <aside class="side" aria-label="Penknife sidebar">
+      <main id="app" aria-live="polite"></main>
+    </aside>
+  </div>
+  <script type="module" src="demo.js"></script>
+</body>
+</html>

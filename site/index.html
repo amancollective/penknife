@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Penknife: find and merge duplicate tickets in Zendesk</title>
+  <meta name="description" content="A free Zendesk sidebar app that spots duplicate tickets while you work and merges them after you review. Upload one zip. No keys, no server, nothing to pay.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'none'; base-uri 'none'; form-action 'none'">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body>
+  <header class="top">
+    <img src="logo.svg" alt="Penknife" class="logo" width="123" height="34">
+    <nav><a href="demo/">Try the demo</a><a href="#install">Install</a><a href="https://github.com/amancollective/penknife">GitHub</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <span class="kicker">Free Zendesk app</span>
+      <h1>Same customer, same problem, three tickets. Merge them in two clicks.</h1>
+      <p>Penknife sits in the ticket sidebar. When you open a ticket, it looks for others about the same problem from the last two weeks, says why each one matched, and merges the one you pick after you've seen exactly what will happen.</p>
+      <p class="cta"><a class="btn primary" href="penknife-zendesk.zip" download>Download the Zendesk app</a><a class="btn" href="demo/">Try it with pretend tickets</a></p>
+      <img class="shot" src="example.png" alt="The Penknife sidebar next to a ticket, listing two likely duplicates from the same customer and one possible duplicate from another customer." width="1200" height="800">
+    </section>
+
+    <section id="how">
+      <h2>What it does</h2>
+      <ul>
+        <li><b>Spots duplicates while you work.</b> Other tickets from the same customer that aren't closed yet, and tickets from anyone that share the key words, from the last 14 days (you can change that).</li>
+        <li><b>Says why.</b> "Same customer · Both mention signing in and password · 2 hours apart." It knows that log in, login and sign in mean the same thing.</li>
+        <li><b>Merges only when you say so.</b> Review merge shows which ticket closes, which stays open, and the notes that will be added. You can edit the notes, keep the other ticket instead, and choose whether the customer sees them.</li>
+        <li><b>No keys, no server.</b> It talks only to your own Zendesk, as you, with your permissions. Nothing goes anywhere else.</li>
+      </ul>
+    </section>
+
+    <section id="install">
+      <h2>Install it</h2>
+      <ol>
+        <li><a href="penknife-zendesk.zip" download>Download penknife-zendesk.zip</a>. Keep it zipped.</li>
+        <li>In Zendesk, open <b>Admin Center</b>, then <b>Apps and integrations</b>, then <b>Zendesk Support apps</b>.</li>
+        <li>Click <b>Upload App</b>, name it Penknife, choose the zip and click <b>Save</b>. Confirm the upload.</li>
+        <li>Click <b>Install</b> when asked. Pick which roles or groups can use it if you like.</li>
+        <li>Open any ticket. Penknife is in the apps panel on the right.</li>
+      </ol>
+      <p>You need to be a Zendesk admin to upload a private app. The <a href="https://github.com/amancollective/penknife#install-it">README</a> has the details and the settings.</p>
+    </section>
+
+    <section>
+      <h2>Want help?</h2>
+      <p>Penknife is made by Aman Dudeja. To get it set up in your help desk, or a Zendesk or Freshdesk app built for your team, get in touch at <a href="https://amandudeja.com">amandudeja.com</a>.</p>
+    </section>
+  </main>
+  <footer class="foot">Penknife is open source under the MIT licence. Zendesk is a trademark of Zendesk, Inc.; Penknife isn't made or endorsed by Zendesk.</footer>
+</body>
+</html>

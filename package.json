@@ -1,0 +1,33 @@
+{
+  "name": "penknife",
+  "version": "1.0.0",
+  "description": "Find and merge duplicate tickets without leaving the ticket. A free Zendesk sidebar app: upload one zip, no keys, no server.",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "author": "Aman Dudeja (https://amandudeja.com)",
+  "homepage": "https://github.com/amancollective/penknife",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/amancollective/penknife.git"
+  },
+  "bugs": {
+    "url": "https://github.com/amancollective/penknife/issues"
+  },
+  "keywords": [
+    "zendesk",
+    "zendesk-app",
+    "duplicate-tickets",
+    "merge-tickets",
+    "customer-support",
+    "help-desk"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test \"test/*.test.js\"",
+    "dev": "node scripts/build.mjs && node scripts/serve.mjs"
+  }
+}
